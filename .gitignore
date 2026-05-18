@@ -1,0 +1,4 @@
+/.env.local
+/.windsurfrules
+/node_modules
+/ts_errors.txt
